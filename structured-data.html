@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What structured data does for a web page</title>
+<meta name="description" content="A short explanation of structured data, JSON-LD and its limits.">
+<link rel="canonical" href="https://seankingyang.github.io/seogeo-test-site/structured-data.html">
+</head>
+<body>
+<nav><a href="./">Home</a> | <a href="structured-data.html">Structured data</a> | <a href="about.html">About</a></nav>
+<main>
+<h1>What structured data does for a web page</h1>
+<p>A person who reads a web page can see at once that a line of text is a price, a street address or the name of an author. A program sees only text and tags. Structured data closes that gap. It is a small block of data in the page that says, in a fixed vocabulary, what the page is about.</p>
+<h2>The vocabulary and the format</h2>
+<p>Most sites use the vocabulary from schema.org. It defines types, such as Article, Product, Organization and Service, and the properties that each type can have. The usual format is JSON-LD, which is a script element with JSON inside it. The visible page does not change when you add it, so the design and the data can be maintained separately.</p>
+<h2>What it can do</h2>
+<p>Search engines can use structured data to understand a page and, for some types, to show a richer search result. An article can show its date, and a product can show its price and availability. The data also helps other programs that collect facts from the web, because they do not have to guess which number is the price and which is the size.</p>
+<h2>What it cannot do</h2>
+<p>Structured data does not make a weak page strong. It is not a promise of a better position, and a search engine is free to ignore it. It must also agree with the visible text. If the markup gives a phone number that a visitor cannot find on the page, the markup is misleading, and a search engine can take action against the site.</p>
+<h2>A sensible order of work</h2>
+<p>First, write a page that answers a real question in enough detail. Next, make sure that the page can be crawled, has a clear title and has one main heading. Then add markup that repeats only the facts that are already visible. Finally, test the markup with a validator, publish it, and measure the result over several weeks. Changes in search take time, and a comparison of two single days proves very little.</p>
+</main>
+</body>
+</html>
